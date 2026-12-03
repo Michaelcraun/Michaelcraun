@@ -143,8 +143,6 @@ If that sounds like you, you can find me at any of the links below. See you ther
 - Created a branch in **Michaelcraun/FireStorage**
 - Created an issue on **mietechnologies/product_catalog_website**
 - Created a branch in **Michaelcraun/Claudova**
-- Commented on an issue in **mietechnologies/product_catalog_website**
-- Published a release in **mietechnologies/product_catalog_website**
 <!--END_SECTION:activity-->
 
 ## 📈 Annual GitHub Stats

@@ -140,8 +140,6 @@ If that sounds like you, you can find me at any of the links below. See you ther
 <!--START_SECTION:activity-->
 - Made a commit on **Michaelcraun/Claudova**
 - Made a commit on **Michaelcraun/FireStorage**
-- Created a branch in **Michaelcraun/FireStorage**
-- Created an issue on **mietechnologies/product_catalog_website**
 <!--END_SECTION:activity-->
 
 ## 📈 Annual GitHub Stats

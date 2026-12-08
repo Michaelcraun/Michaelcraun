@@ -139,7 +139,6 @@ If that sounds like you, you can find me at any of the links below. See you ther
 **NOTE:** This data includes only what data is publicly available on GitHub. It does not contain any information about private repositories and is updated every morning at 05:15 UTC. 
 <!--START_SECTION:activity-->
 - Made a commit on **Michaelcraun/Claudova**
-- Made a commit on **Michaelcraun/FireStorage**
 <!--END_SECTION:activity-->
 
 ## 📈 Annual GitHub Stats

@@ -138,6 +138,7 @@ If that sounds like you, you can find me at any of the links below. See you ther
 ## ⚡️ Recent GitHub Activity
 **NOTE:** This data includes only what data is publicly available on GitHub. It does not contain any information about private repositories and is updated every morning at 05:15 UTC. 
 <!--START_SECTION:activity-->
+- Reviewed a PR in **WyrdcraftOnline/custom-models**
 - Made a commit on **Michaelcraun/Claudova**
 <!--END_SECTION:activity-->
 
